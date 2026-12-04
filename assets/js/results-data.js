@@ -181,6 +181,24 @@ const PINUPS_RESULTS = [
       { name: "Apples", score: 58, bolters: 0, squares: 1 },
     ],
   },
+  {
+    date: "2026-12-03",
+    opponent: "Hardy's Hitmen",
+    homeAway: "Away",
+    venue: "Admiral Hardy",
+    pinupsScore: 435,
+    opponentScore: 417,
+    players: [
+      { name: "Carl", score: 61, bolters: 2, squares: 1 },
+      { name: "Paul", score: 53, bolters: 1, squares: 0 },
+      { name: "Benji", score: 51, bolters: 3, squares: 0 },
+      { name: "Taylor", score: 57, bolters: 0, squares: 0 },
+      { name: "Bigs", score: 47, bolters: 3, squares: 1 },
+      { name: "Mike", score: 54, bolters: 3, squares: 0 },
+      { name: "Merv", score: 57, bolters: 1, squares: 0 },
+      { name: "Apples", score: 55, bolters: 3, squares: 1 },
+    ],
+  },
 ];
 
 // Manual Skittle of the Week awards not tied to a specific recorded match result.
