@@ -189,7 +189,7 @@ const PINUPS_RESULTS = [
     pinupsScore: 435,
     opponentScore: 417,
     players: [
-      { name: "Carl", score: 61, bolters: 2, squares: 1 },
+      { name: "Carl", score: 61, bolters: 3, squares: 1 },
       { name: "Paul", score: 53, bolters: 1, squares: 0 },
       { name: "Benji", score: 51, bolters: 3, squares: 0 },
       { name: "Taylor", score: 57, bolters: 0, squares: 0 },
