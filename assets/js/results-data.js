@@ -199,6 +199,24 @@ const PINUPS_RESULTS = [
       { name: "Apples", score: 55, bolters: 3, squares: 1 },
     ],
   },
+  {
+    date: "2026-12-11",
+    opponent: "Diamonds",
+    homeAway: "Home",
+    venue: "The Rock",
+    pinupsScore: 455,
+    opponentScore: 428,
+    players: [
+      { name: "Carl", score: 68, bolters: 0, squares: 2 },
+      { name: "Paul", score: 56, bolters: 2, squares: 0 },
+      { name: "Tyson", score: 67, bolters: 2, squares: 2 },
+      { name: "Shiney", score: 56, bolters: 5, squares: 1 },
+      { name: "Taylor", score: 51, bolters: 2, squares: 0 },
+      { name: "Jack", score: 56, bolters: 1, squares: 0 },
+      { name: "Mike", score: 46, bolters: 2, squares: 0 },
+      { name: "Apples", score: 55, bolters: 2, squares: 0 },
+    ],
+  },
 ];
 
 // Manual Skittle of the Week awards not tied to a specific recorded match result.
