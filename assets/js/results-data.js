@@ -221,7 +221,7 @@ const PINUPS_RESULTS = [
     date: "2026-12-18",
     opponent: "Red Barrels",
     homeAway: "Away",
-    venue: "TBC",
+    venue: "Chapelhay Tavern",
     pinupsScore: 429,
     opponentScore: 422,
     players: [
