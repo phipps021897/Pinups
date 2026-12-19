@@ -217,6 +217,24 @@ const PINUPS_RESULTS = [
       { name: "Apples", score: 55, bolters: 2, squares: 0 },
     ],
   },
+  {
+    date: "2026-12-18",
+    opponent: "Red Barrels",
+    homeAway: "Away",
+    venue: "TBC",
+    pinupsScore: 429,
+    opponentScore: 422,
+    players: [
+      { name: "Paul", score: 58, bolters: 3, squares: 0 },
+      { name: "Tyson", score: 56, bolters: 2, squares: 0 },
+      { name: "Taylor", score: 49, bolters: 4, squares: 0 },
+      { name: "Jack", score: 61, bolters: 2, squares: 1 },
+      { name: "Diego", score: 51, bolters: 5, squares: 1 },
+      { name: "Mike", score: 56, bolters: 2, squares: 1 },
+      { name: "Merv", score: 44, bolters: 4, squares: 0 },
+      { name: "Apples", score: 54, bolters: 5, squares: 0 },
+    ],
+  },
 ];
 
 // Manual Skittle of the Week awards not tied to a specific recorded match result.
